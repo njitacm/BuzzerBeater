@@ -1,5 +1,5 @@
 # NJIT Student Chapter of ACM: Buzzer Beater
-Purpose: Determing order of buzzer beaters pressed via the interrupt controller peripheral
+Purpose: Determing order of buzzer beaters pressed via the interrupt controller peripheral of the STM8S103F3
  
 ## Toolchain
 - SPL Library for quick development while having low overhead
