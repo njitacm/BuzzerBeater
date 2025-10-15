@@ -1,0 +1,7 @@
+*.o
+*.ls
+*.sm8
+*.json
+*.hex
+*.bin
+.vscode/
